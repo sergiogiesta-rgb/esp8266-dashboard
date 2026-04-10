@@ -27,7 +27,7 @@ client.on("connect", () => {
 
 client.on("message", (topic, message) => {
   if (topic === "casa/temperatura") {
-    document.getElementById("temp").innerText = message.toString() + " °C";
+    document.getElementById("temp").innerText = message.toString() + " °C temp";
   }
 });
 </script>
